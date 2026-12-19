@@ -1,3 +1,4 @@
+import BookCore
 import SwiftUI
 
 @main
