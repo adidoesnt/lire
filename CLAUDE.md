@@ -2,8 +2,9 @@
 
 An iPhone app for tracking books: search or scan to add, shelve as want to read / reading / read / abandoned, rate and take notes. Built with SwiftUI and SwiftData.
 
-- User stories: `docs/user-stories.md` (v1 scope)
-- Design: `docs/design.md` (palette, screens)
+- User stories: `docs/20261219_233055_user_stories.md` (v1 scope)
+- Design: `docs/20261219_233229_design.md` (palette, screens)
+- Data model: `docs/20261219_235859_data_model.md` (models, matching, search boundary)
 
 ## Layout
 - `Packages/BookCore/` — models, services (Open Library client), business logic. Put new logic here. Has its own unit tests.
